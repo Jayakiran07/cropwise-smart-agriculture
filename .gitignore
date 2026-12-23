@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+models/*.joblib
+data/*.db
+.env
+.env.*
+.pytest_cache/
+.vscode/
+.idea/
+Thumbs.db
